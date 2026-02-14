@@ -1,0 +1,48 @@
+/* Center everything on the page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;           /* 100% of the screen height */
+    margin: 0;
+    background-color: #f0f2f5; /* Light grey background */
+    font-family: sans-serif;
+}
+
+/* The white box in the middle */
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;     /* Rounded corners */
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+/* The Dice Square */
+#dice {
+    width: 80px;
+    height: 80px;
+    margin: 20px auto;
+    background-color: #333;  /* Dark dice */
+    color: white;            /* White number */
+    font-size: 2.5rem;
+    border-radius: 12px;
+    display: flex;           /* Centers the number inside the dice */
+    justify-content: center;
+    align-items: center;
+}
+
+/* The Button */
+button {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
